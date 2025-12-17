@@ -1,0 +1,7 @@
+{
+  "name": "PropManager 360 AI",
+  "description": "A comprehensive Property Management System dashboard integrating CRM, Finance, and Maintenance workflows with AI-driven insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
